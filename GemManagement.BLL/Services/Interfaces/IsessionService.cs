@@ -13,7 +13,7 @@ namespace GymManagement.BLL.Services.Interfaces
     {
         // Get All Session
 
-        Task<IEnumerable<SessionViewModel>> GetAllSessionAsync(CancellationToken ct = default);
+        public Task<IEnumerable<SessionViewModel>> GetAllSessionAsync(CancellationToken ct = default);
 
     }
 }

@@ -1,7 +1,9 @@
-﻿namespace GymManagement.DAL.Repositories.Classes
-{
+﻿using GymManagement.DAL.Models;
+
+using GymManagement.DAL.Repositories.Interfaces;
     public interface ISessionRepository
     {
-        Task GetSessionsWithTrainerAndCategory(CancellationToken ct);
+    Task<int> CountOfBookedSlitsAsync(int id, CancellationToken ct);
+    public Task<IEnumerable<Session>> GetSessionsWithTrainerAndCategory(CancellationToken ct = default);
+        
     }
-}

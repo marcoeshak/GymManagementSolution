@@ -20,14 +20,14 @@ namespace GymManagement
             builder.Services.AddScoped<IPlanRepository, PlanRepository>();
             builder.Services.AddScoped<IPlanService, PlanService>();
 
+
             builder.Services.AddControllersWithViews();
 
             builder.Services.AddScoped(typeof(IGenericRepository<>), typeof(GenericRepository<>));
-            
             builder.Services.AddScoped<IMemberService, MemberService>();
-
             builder.Services.AddScoped<UnitOfWork, UnitOfWork>();
-            builder.Services.AddScoped<DAL.Repositories.Classes.ISessionRepository, SessionRepository>();
+            builder.Services.AddScoped<ISessionRepository, SessionRepository>();
+            builder.Services.AddScoped<IsessionService, SessionService>();
 
 
             builder.Services.AddDbContext<GymDbContext>(options =>

@@ -44,5 +44,6 @@ namespace GymManagement.BLL.ViewModels.SessionViewModel
             }
         }
 
+        public int AvailableSlots { get; internal set; }
     }
 }
