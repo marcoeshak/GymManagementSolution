@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
   <Project Path="GemManagement.BLL/GymManagement.BLL.csproj" Id="d8c321b5-3f21-4a59-b119-a4ca86778ce1" />
   <Project Path="GymManagement.DAL/GymManagement.DAL.csproj" Id="4413dd7a-e790-4aba-a059-a25e469277cc" />
   <Project Path="GymManagement/GymManagement.csproj" />

@@ -1,3 +1,4 @@
+using GymManagement.BLL.Profiles;
 using GymManagement.BLL.Services.Classes;
 using GymManagement.BLL.Services.Interfaces;
 using GymManagement.DAL;
@@ -28,7 +29,7 @@ namespace GymManagement
             builder.Services.AddScoped<UnitOfWork, UnitOfWork>();
             builder.Services.AddScoped<ISessionRepository, SessionRepository>();
             builder.Services.AddScoped<IsessionService, SessionService>();
-
+            builder.Services.AddAutoMapper(X => X.AddProfiles(new MappingProfiles));
 
             builder.Services.AddDbContext<GymDbContext>(options =>
             {

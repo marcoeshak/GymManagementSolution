@@ -1,4 +1,5 @@
-﻿using GymManagement.BLL.Services.Interfaces;
+﻿using AutoMapper;
+using GymManagement.BLL.Services.Interfaces;
 using GymManagement.DAL.Models;
 using GymManagement.DAL.Repositories.Interfaces;
 using GymManagementSystem.BLL.ViewModels.MemberViewModels;
@@ -16,6 +17,14 @@ namespace GymManagement.BLL.Services.Classes
         private readonly IGenericRepository<MemberShip> _membershipRepository;
         private readonly IGenericRepository<HealthRecord> _healthRecordRepository;
         private readonly IGenericRepository<Booking> _bookingRepository;
+        private readonly IunitOfWork unitofwork;
+        private readonly IMapper mapper;
+
+        public MemberService (IunitOfWork _unitofwork , IMapper _mapper  )
+        {
+            _unitofwork = unitofwork;
+            _mapper = mapper;
+        }
 
         public MemberService(
             IGenericRepository<Member> memberRepository,
